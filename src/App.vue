@@ -1,5 +1,4 @@
 <script setup>
-import zgomesLibrary from './components/zgomes-library.vue';
 import Form from './components/Form.vue'
 </script>
 
